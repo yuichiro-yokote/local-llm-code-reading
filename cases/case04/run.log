@@ -1,0 +1,4 @@
+# CEVAL_SOURCE_BEGIN:case04/run.log
+event=resolved_config batch_size=16 epochs=20 seed=7
+event=training_started
+# CEVAL_SOURCE_END:case04/run.log
